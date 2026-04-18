@@ -1,0 +1,3 @@
+po_id,material_id,order_qty,order_date,delivery_date,status,arrival_status
+"511","102","180","2026-04-14","2026-04-17","ORDERED","IN_TRANSIT"
+"512","103","170","2026-04-14","2026-04-20","ORDERED","IN_TRANSIT"
